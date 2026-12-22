@@ -1,0 +1,4 @@
+method: "vanilla_kd"
+alpha_kd: 0.9
+temperature: 4.0
+use_gcr: false

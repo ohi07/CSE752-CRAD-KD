@@ -1,0 +1,16 @@
+dataset: "cifar10"
+num_classes: 10
+image_size: 32
+train_size: 45000
+val_size: 5000
+test_size: 10000
+teacher_epochs:
+  strong: 200
+  medium: 50
+  weak: 15
+  noisy20: 200
+student_epochs: 200
+imbalance_ratios: [1, 10, 50]
+mean: [0.4914, 0.4822, 0.4465]
+std: [0.2023, 0.1994, 0.2010]
+cifar_c_dir: "../Dataset/extracted/CIFAR-10-C"

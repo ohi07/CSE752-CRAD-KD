@@ -1,0 +1,27 @@
+method: "crad_kd"
+alpha_kd: 0.7
+temperature: 2.0
+alpha_dkd: 1.0
+beta_dkd: 4.0
+
+# Reliability weighting
+reliability_mode: "auto"  # auto -> val_competence for IR=1, ema_prototype for IR>1 (no oracle val leakage)
+phi: null                 # null -> 1.0 when IR=1 else 0.5
+gamma: 0.5
+w_min: 0.1
+w_max: 2.5
+delta_0: 0.05
+lambda_lap: 2.0
+
+# EMA Prototype Gate settings (used when reliability_mode is ema_prototype or hybrid)
+proto_momentum: 0.9
+proto_tau: 0.5
+proto_lambda_anchor: 0.25
+
+# Component toggles for ablations
+use_temp_scaling: true
+use_zscore: true
+use_tail_comp: true
+use_error_correction: true
+use_gcr: true
+gcr_delta: 0.0

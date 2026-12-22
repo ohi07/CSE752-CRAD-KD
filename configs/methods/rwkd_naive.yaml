@@ -1,0 +1,7 @@
+method: "rwkd_naive"
+alpha_kd: 0.7
+temperature: 4.0
+gamma: 0.5
+w_min: 0.1
+w_max: 2.5
+use_gcr: false

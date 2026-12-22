@@ -1,0 +1,6 @@
+method: "dkd"
+alpha_kd: 0.7
+temperature: 4.0
+alpha_dkd: 1.0
+beta_dkd: 4.0
+use_gcr: false

@@ -1,0 +1,15 @@
+dataset: "cifar100"
+num_classes: 100
+image_size: 32
+train_size: 45000
+val_size: 5000
+test_size: 10000
+teacher_epochs:
+  strong: 200
+  medium: 50
+  weak: 15
+  noisy20: 200
+student_epochs: 200
+imbalance_ratios: [1, 10, 50, 100]
+mean: [0.5071, 0.4867, 0.4408]
+std: [0.2675, 0.2565, 0.2761]

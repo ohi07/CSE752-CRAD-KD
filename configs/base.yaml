@@ -1,0 +1,43 @@
+# Shared base configuration for CRAD-KD experiments
+project_name: "CRAD-KD"
+seed: 42
+seeds_3: [42, 123, 456]
+seeds_5: [42, 123, 456, 789, 1024]
+
+hardware:
+  device: "auto"          # auto -> cuda if available else cpu
+  amp: true               # FP16 AMP on CUDA (disabled automatically on CPU)
+  num_workers: 4
+  pin_memory: true
+  cudnn_benchmark: true
+  deterministic: false
+
+paths:
+  dataset_raw_dir: "../Dataset"
+  dataset_extracted_dir: "../Dataset/extracted"
+  splits_dir: "./data_splits"
+  outputs_dir: "./outputs"
+  checkpoints_dir: "./outputs/checkpoints"
+  logs_dir: "./outputs/logs"
+  eda_dir: "./outputs/eda"
+  results_dir: "./outputs/results"
+
+teacher_optim:
+  optimizer: "sgd"
+  lr: 0.1
+  momentum: 0.9
+  nesterov: false
+  weight_decay: 5.0e-4
+  batch_size: 128
+  lr_scheduler: "cosine"
+  eta_min: 0.0
+
+student_optim:
+  optimizer: "sgd"
+  lr: 0.05
+  momentum: 0.9
+  nesterov: false
+  weight_decay: 5.0e-4
+  batch_size: 128
+  lr_scheduler: "cosine"
+  eta_min: 0.0

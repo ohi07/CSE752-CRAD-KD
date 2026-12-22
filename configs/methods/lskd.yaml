@@ -1,0 +1,4 @@
+method: "lskd"
+alpha_kd: 0.7
+temperature: 2.0
+use_gcr: false

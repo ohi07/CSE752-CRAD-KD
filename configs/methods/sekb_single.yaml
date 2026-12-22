@@ -1,0 +1,4 @@
+method: "sekb_single"
+alpha_kd: 0.7
+temperature: 4.0
+use_gcr: false

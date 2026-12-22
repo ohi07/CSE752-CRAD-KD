@@ -1,0 +1,3 @@
+method: "ce_scratch"
+alpha_kd: 0.0
+use_gcr: false

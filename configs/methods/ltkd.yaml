@@ -1,0 +1,5 @@
+method: "ltkd"
+alpha_kd: 0.7
+temperature: 4.0
+ltkd_tau: 1.0
+use_gcr: false

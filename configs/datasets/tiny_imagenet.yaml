@@ -1,0 +1,15 @@
+dataset: "tiny_imagenet"
+num_classes: 200
+image_size: 64
+train_size: 90000
+val_size: 10000
+test_size: 10000
+teacher_epochs:
+  strong: 120
+  medium: 40
+  weak: 12
+  noisy20: 120
+student_epochs: 120
+imbalance_ratios: [1]
+mean: [0.4802, 0.4481, 0.3975]
+std: [0.2302, 0.2265, 0.2262]
